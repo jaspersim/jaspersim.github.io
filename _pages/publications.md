@@ -9,6 +9,8 @@ author_profile: false
 
 (Please contact me for papers not available here.)
 
+Nguyen, L., **Sim, J. H.** (2026). Stability and change in heritage grammar: Variable object expression across generations of Canberra Vietnamese. FirstView. _Language Variation and Change_, 1-25. https://doi.org/10.1017/S095439452610074X [[OA paper]](https://doi.org/10.1017/S095439452610074X)
+
 Nguyen, L., **Sim, J. H.** (2026). Shifting rules across generations: Variable subject expression in the Canberra Vietnamese heritage language. FirstView. _Language Variation and Change_, 1-25. https://doi.org/10.1017/S0954394525100641 [[OA paper]](https://doi.org/10.1017/S0954394525100641)
 
 **Sim, J. H.** & Post, B. (2025). Systematicity in variability: English coda laterals of English-Malay bilinguals in multi-accent Singapore. OnlineFirst. _Language and Speech_. https://doi.org/10.1177/00238309251349201 [[paper]](https://doi.org/10.1177/00238309251349201) [[accepted manuscript]](/assets/documents/l&s_2025.pdf)
@@ -59,7 +61,11 @@ Li, K. K.\*, Schwarz, J., **Sim, J. H.**, Zhang, Y., Buchanan-Worster, E., Post,
 
 **\* Presenting author**
 
-Sim, J. H. (2025, November 10-12). Understanding child bilingual phonological acquisition in multi-accent settings: Stop voicing contrasts in Singaporean Chinese and Malay Preschoolers. Paper presented at MAALIC 2025 (Malaysian Association of Applied Linguistics International Conference), Kuala Lumpur, Malaysia.
+Vaish, V., **Sim, J. H.\***, Sun, B., Saidi, N., Benogopal, P. (2026, October 15-18). What shapes early English literacy? Social, language and intervention factors among bilingual preschoolers from low-income homes in Singapore. Presented at special session ‘Literacy Landscapes in Singapore: Evidence, Ecology, and Teacher Preparation’, TERA-WERA 2026, Kaoshiung, Taiwan.
+
+**Sim, J. H.\***, Kwek, G., Nguyen, Li. (2026, June 25-27). Quantifying multilingualism and ethnic identity: Intra-generational differences in Singapore. Inter- and Intra-generational Dynamics of Multilingualism, Hamburg, Germany.
+
+**Sim, J. H.\*** (2025, November 10-12). Understanding child bilingual phonological acquisition in multi-accent settings: Stop voicing contrasts in Singaporean Chinese and Malay Preschoolers. Paper presented at MAALIC 2025 (Malaysian Association of Applied Linguistics International Conference), Kuala Lumpur, Malaysia.
 
 **Sim, J. H.\***, Kwek, G., Nguyen, Li. (2025, October 29 – November 2). Quantifying Multilingualism and Ethnic Identity: Insights from Singapore. APERA-TERA 2025, Kaohsiung, Taiwan.
 
@@ -119,6 +125,10 @@ Koh, S.\*, Koh, L.\*, **Sim, J. H.**\*, Ng, K.\* & Mohan, J.\* (2017, Jun 29). E
 ## Presentations and seminars
 
 **\* Presenting author**
+
+Sim, J. H. (2026, 2 June). Acquiring a contact variety: Insights from Singaporean preschoolers. Presented to the Oxford Phonetics Lab.
+
+Sim, J. H. (2026, 27 May). Prosodic variation in Singapore English: Effects of multilingual experience on production and perception. Presented the research seminar lecture at the Centre for Speech, Hearing and Communication Research, Cardiff Metropolitan University.
 
 Sim, J. H. (2025, 22 May). Perceiving lexical stress in Singapore English: The role of f0 cues and bilingual background. Presented in-person at the Multilingualism, language contact, language variation colloquium, Humboldt University, Berlin.
 
