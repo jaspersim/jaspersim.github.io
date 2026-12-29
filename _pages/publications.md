@@ -9,6 +9,8 @@ author_profile: false
 
 (Please contact me for papers not available here.)
 
+**Sim, J. H.**, & Jia, Y. (2026). Acquiring a contact variety: English stop voicing contrast in Singaporean preschoolers. FirstView. _Journal of Child Language_. https://doi.org/10.1017/S0305000926101135 [[OA paper]](https://doi.org/10.1017/S0305000926101135)
+
 Nguyen, L., **Sim, J. H.** (2026). Stability and change in heritage grammar: Variable object expression across generations of Canberra Vietnamese. FirstView. _Language Variation and Change_, 1-25. https://doi.org/10.1017/S095439452610074X [[OA paper]](https://doi.org/10.1017/S095439452610074X)
 
 Nguyen, L., **Sim, J. H.** (2026). Shifting rules across generations: Variable subject expression in the Canberra Vietnamese heritage language. FirstView. _Language Variation and Change_, 1-25. https://doi.org/10.1017/S0954394525100641 [[OA paper]](https://doi.org/10.1017/S0954394525100641)
